@@ -64,16 +64,18 @@
 				<h1>Engine 2 - 600lbf Nitrous/IPA Liquid Rocket Engine</h1>
 				<!--<span class="image main"><img src="images/image.png" alt="" /></span>-->
 				<p>This is my second rocket engine developed as Liquid Propulsion Lead at HAP (Hornet Aerospace & Propulsion). It is designed to produce 600
-					lbf, at 600 psi. This project was started in the Spring 2025 semester, and was hot fired for the first time on Jan 3, 2026. Issues with electronics and feed system
-					caused the engine to be unable to sustain combustion. Specific issues experienced were GN2 leaks during tank pressurization and unreliable valve control
-					due to water getting in electronics. An extreme ice buildup was observed on the engine during oxidizer load, which is believed to have melted and flooded the igniter during the ignition sequence.
+					lbf at 600 psi. This project was started in the Spring 2025 semester, and was hot-fired for the first time on Jan 3, 2026. Issues with electronics and feed system
+					caused the engine to be unable to sustain combustion. Specific issues experienced were GN2 leaks during tank pressurization and a N2O valve not fully closing. An extreme 
+					ice buildup was observed on the engine during oxidizer load due to the N2O valve leaking nitrous oxide into the combustion chamber.
 					 These issues will be solved and more testing will follow.</p>
 				<h3> General Design </h3>
-					<p> The engine utilizes IPA/N₂O as propellants at a MR of 3.5. The injector is a triplet impinging design, O-F-O. 
+					<p> The engine utilizes IPA/N₂O as propellants at a MR of 3.5. The injector is a triplet impinging design, O-F-O. It is made out of 3 aluminum parts, which allows for the
+						injector to be traditionally manufactured. Interfaces between the parts were designed such that a failure of any o-ring would not result in cross propellant leakage. Possible leak paths were designed to be vented to the atmosphere. 
 						Film cooling is used as the primary cooling method. The injector architecture is designed to be compatible with a future regeneratively cooled engine.
-						 The feed system uses 2 seamless aluminum tanks for the propellants, and nitrogen is used to pressurize the tanks.</p>
+						 The feed system uses 2 seamless aluminum tanks for the propellants, and nitrogen is used to pressurize the tanks. Pilot operated solenoid valves were the main valve type used on the feed system. </p>
 					<p> The control system for the engine and feed system is a modified version of LabJack's LJStreamM LabVIEW program.
-					  It runs on a LabJack T7 and allows the operator to see live data/send commands to the control system through a LabVIEW GUI. 
+					  It runs on a LabJack T7 and allows the operator to see live data and send commands to the control system through a LabVIEW GUI. 8 pressure transducers and 4 load cells were used as analog inputs. 11 digital I/O pins were used for controlling valves,
+					  sending commands to an arduino controlling the TVC linear actuators, and controlling the igniter. 
 					  A portion of the GUI is shown below.</p>
 					<span class="image fit"><img src="images/eng2/labview.png" alt="" /></span>
 					<p> </p>
@@ -81,6 +83,11 @@
 					An early version of the feed system is also displayed in the CAD.</p>
 
 				<span class="image fit"><img src="images/old eng2 cad.png" alt="" /></span>
+				<h3> Future Work </h3>
+				<p> Planned upgrades include new tanks with a higher pressure rating, pneumatic ball valves to replace problematic solenoid valves, an optimized feed system frame to reduce extra weight and packaging size, a separate regulator for the fuel tank,
+					a redesigned electronics box to allow for easier access to components and less wiring complexity, and improved software to allow for better communication between controllers. Future work will be carried out by Hornet Aerospace & Propulsion, 
+					and documentation will be provided <a href="https://hornet-aero.base44.app/projects/6a5bcffd05ca355e0bf6fabd">here</a>.</p>
+		
 		<!-- <section id="countdown" style="text-align:center; padding:10px 0;">
 		<h2>Engine 2 Countdown</h2>
 		<div id="timer" style="font-size:2rem; margin-top:10px;">
