@@ -3507,7 +3507,8 @@ input, select, textarea {
 	margin-top: 0;
 }
 
-.columnimggrid .gallery-caption figcaption {
+.columnimggrid .gallery-caption figcaption,
+.pump-milestones .mySlides .text {
 	background: rgba(0, 0, 0, 0.65);
 	bottom: 0;
 	color: #fff;
@@ -3520,4 +3521,108 @@ input, select, textarea {
 	width: 100%;
 	text-align: center;
 }
-		
+
+/* Centrifugal pump */
+
+.tiles article.pump-tile > .image {
+	background: #424951;
+}
+
+.tiles article.pump-tile > .image img {
+	aspect-ratio: 527 / 604;
+	height: auto;
+	object-fit: contain;
+	padding: 8%;
+}
+
+.tiles article.pump-tile > .image:before {
+	opacity: 0.44;
+}
+
+.tiles article.pump-tile > a {
+	text-shadow: 0 1px 4px #25282d;
+}
+
+.pump-overview {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1em;
+	max-width: 47em;
+	margin: 0 auto 2em;
+}
+
+.pump-overview figure {
+	margin: 0;
+}
+
+.pump-overview .image.fit,
+.pump-cutaway .image.fit {
+	width: 100%;
+	max-width: 47em;
+}
+
+.pump-overview .image.fit {
+	background: #f5f5f5;
+}
+
+.pump-overview img {
+	height: auto;
+	aspect-ratio: 1;
+	object-fit: contain;
+	padding: 0.75em;
+}
+
+.pump-cutaway {
+	margin: 0 0 2.5em;
+}
+
+.pump-cutaway img {
+	height: auto;
+}
+
+.pump-test-chart {
+	margin: 0 0 3em;
+}
+
+.pump-test-chart img,
+.pump-gallery .columnimggrid img {
+	height: auto;
+}
+
+.pump-overview figcaption,
+.pump-cutaway figcaption,
+.pump-test-chart figcaption {
+	margin-top: 0.65em;
+	font-size: 0.9em;
+	line-height: 1.5;
+	text-align: center;
+}
+
+.pump-milestones {
+	margin-bottom: 3em;
+}
+
+.pump-milestones .mySlides img {
+	display: block;
+	height: auto;
+	aspect-ratio: 1;
+	object-fit: contain;
+	background: #a19667;
+}
+
+.pump-milestones .numbertext,
+.pump-milestones .prev,
+.pump-milestones .next {
+	text-shadow: 0 1px 4px #222, 0 0 3px #222;
+}
+
+.pump-gallery .columnimggrid a {
+	display: block;
+	border: 0;
+}
+
+@media screen and (max-width: 736px) {
+	.pump-test-chart .image.fit {
+		width: 100%;
+	}
+}
